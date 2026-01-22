@@ -1,0 +1,118 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Oswald', sans-serif;
+    background-color: #E8D8C4;
+    color: #000;
+}
+
+/* --- HEADER --- */
+header { padding: 20px 40px; }
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+.search-icon i { font-size: 45px; cursor: pointer; }
+
+.socials { display: flex; align-items: center; gap: 15px; }
+.yt-group { display: flex; align-items: center; gap: 5px; }
+.yt-group i { font-size: 28px; }
+.yt-text { font-size: 24px; font-weight: bold; letter-spacing: -1px; }
+.socials i { font-size: 28px; color: #000; }
+
+nav { display: flex; justify-content: flex-end; margin-bottom: 50px; }
+nav ul { list-style: none; display: flex; gap: 20px; }
+nav ul li a {
+    text-decoration: none;
+    color: #7a0b0b; /* Merah Maroon */
+    font-size: 22px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+/* 'CONTACT' warna beige/emas */
+nav ul li a.active { color: #d8c690; }
+
+/* --- KONTAK FORM STYLE --- */
+.contact-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* Tajuk Besar */
+.contact-container h1 {
+    color: #7a0b0b; /* Merah Maroon */
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 40px;
+    text-align: left; /* Ikut gambar, nampak align kiri sikit */
+}
+
+/* Styling Borang */
+.custom-form {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.form-group {
+    display: flex;
+    align-items: baseline; /* Supaya teks label sebaris dengan garisan */
+    gap: 15px;
+}
+
+.form-group label {
+    color: #7a0b0b; /* Merah Maroon */
+    font-size: 28px;
+    font-weight: 800;
+    white-space: nowrap; /* Jangan bagi label turun baris */
+}
+
+/* Garisan Input */
+.line-input {
+    border: none;
+    border-bottom: 3px solid #000; /* Garisan hitam tebal */
+    background: transparent;
+    font-size: 24px;
+    color: #000;
+    flex-grow: 1; /* Panjangkan garisan */
+    outline: none;
+    padding-bottom: 5px;
+    width: 50%; /* Agak-agak panjang macam gambar */
+}
+
+/* Khas untuk bahagian 'Leave us a message' */
+.message-group {
+    align-items: flex-start; /* Label duk atas */
+}
+
+.lines-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* Jarak antara dua garisan message */
+}
+
+.full-width {
+    width: 100%; /* Garisan message panjang sampai hujung */
+}
+
+/* Responsif Mobile */
+@media (max-width: 768px) {
+    .contact-container h1 { font-size: 28px; text-align: center; }
+    
+    .form-group {
+        flex-direction: column; /* Label atas, garisan bawah */
+        gap: 10px;
+        width: 100%;
+    }
+    
+    .line-input { width: 100%; }
+    
+    nav { justify-content: center; }
+}
+

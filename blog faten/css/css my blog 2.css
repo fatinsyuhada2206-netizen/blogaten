@@ -1,0 +1,125 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Oswald', sans-serif;
+    background-color: #E8D8C4;
+    color: #000;
+}
+
+/* --- HEADER --- */
+header {
+    padding: 20px 40px;
+}
+
+/* Top Bar (Search & Icons) */
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.search-icon i {
+    font-size: 45px;
+    color: #000;
+    cursor: pointer;
+}
+
+.right-icons {
+    display: flex;
+    align-items: center;
+}
+
+.socials {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.yt-group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.yt-group i { font-size: 28px; }
+.yt-text { font-size: 24px; font-weight: bold; letter-spacing: -1px; }
+
+.socials i { font-size: 28px; color: #000; }
+
+/* Header Main (Tajuk Kiri, Menu Kanan) */
+.header-main {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end; /* Align bawah supaya menu sebaris dengan tajuk */
+    margin-bottom: 40px;
+    flex-wrap: wrap; /* Supaya responsif */
+    gap: 20px;
+}
+
+.site-quote h1 {
+    color: #7a0b0b; /* Merah Maroon */
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.2;
+    text-transform: none; /* Kekalkan huruf besar/kecil ikut ayat */
+}
+
+/* Navigasi */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #7a0b0b; /* Merah Maroon */
+    font-size: 22px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+/* 'MY BLOG' warna beige/emas */
+nav ul li a.active {
+    color: #d8c690;
+}
+
+/* --- GRID GAMBAR --- */
+.gallery-grid {
+    display: grid;
+    /* 4 Lajur (Column) yang sama besar */
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px; /* Jarak antara gambar */
+    padding: 0 40px 60px 40px;
+}
+
+.image-box {
+    width: 100%;
+    aspect-ratio: 3/4; /* Bentuk menegak (potret) */
+    overflow: hidden;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Responsif (Mobile) */
+@media (max-width: 900px) {
+    .header-main {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr); /* Jadi 2 lajur di skrin kecil */
+    }
+}
